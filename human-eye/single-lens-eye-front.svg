@@ -84,25 +84,11 @@
 </g>
 </g>
 </g>
-<g stroke-width='2.2'>
-<path d='M-360 0V34.55' fill='none'/>
-<g transform='matrix(0.0,1.0,-1.0,0.0,-360.0,34.0)'>
-<g stroke-dasharray='none' stroke-dashoffset='0.0'>
- <g stroke-linejoin='miter'>
- <path d='M7.03818 0L1.09999 2.65451V0V-2.65451Z'/>
- </g>
- </g>
+<g fill='#000' stroke='#000'>
+<path d='M-361.09999 0V34H-364L-360 44L-356 34H-358.90001V0Z' stroke='none'/>
 </g>
-</g>
-<g stroke-width='2.2'>
-<path d='M120 0V-5.21667' fill='none'/>
-<g transform='matrix(0.0,-1.0,1.0,0.0,120.0,-4.66667)'>
-<g stroke-dasharray='none' stroke-dashoffset='0.0'>
- <g stroke-linejoin='miter'>
- <path d='M7.03818 0L1.09999 2.65451V0V-2.65451Z'/>
- </g>
- </g>
-</g>
+<g fill='#000' stroke='#000'>
+<path d='M118.90001 0V-4.66667H116L120-14.66667L124-4.66667H121.09999V0Z' stroke='none'/>
 </g>
 <g stroke-width='1.0'>
 <path d='M0-84H144' fill='none'/>
