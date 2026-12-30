@@ -8,181 +8,58 @@
 <g stroke-miterlimit='10' transform='translate(-12.224164,-45.100876)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
 <g stroke-width='0.4'>
-<g stroke-linecap='round'>
 <g stroke-linejoin='round'>
+<g stroke-linecap='round'>
 <style> .band { --low:scaleY(1.375); --high:scaleY(.625) } .weight { --low:translateY(-36px); --high:translateY(36px) } @media (prefers-reduced-motion: no-preference) { @keyframes swing { from { transform:var(--low) } to { transform:var(--high) } } .band, .weight { animation:swing .9s cubic-bezier(.364,0,.636,1) infinite alternate; } } </style>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<g fill='#7a7a7a' stroke='#7a7a7a'>
-<g stroke-dasharray='5.0,4.0' stroke-dashoffset='0.0'>
-<path d='M-52-120H52' fill='none'/>
+<g stroke-width='0.75'>
+<g fill='#5c5c5c' stroke='#5c5c5c'>
+<g stroke-dasharray='4.5,3.5' stroke-dashoffset='0.0'>
+<path d='M-50-120H50' fill='none'/>
 </g>
 </g>
 </g>
+<g stroke-width='1.04'>
+<path d='M-27 14H27L26 10H-26Z' fill='none'/>
+</g>
+<g stroke-width='1.04'>
+<path d='M0 10V3.6' fill='none'/>
+</g>
+<g stroke-width='1.85'>
+<path d='M-5 0C-5 2.76146-2.76146 5 0 5S5 2.76146 5 0' fill='none'/>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3.6 0C3.6 1.98825 1.98825 3.6 0 3.6S-3.6 1.98825-3.6 0S-1.98825-3.6 0-3.6S3.6-1.98825 3.6 0ZM0 0'/>
 </g>
 </g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='1.5'>
-<path d='M-50 9H50' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-48 9L-42 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-40 9L-34 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-32 9L-26 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-24 9L-18 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-16 9L-10 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M-8 9L-2 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M0 9L6 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M8 9L14 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M16 9L22 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M24 9L30 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M32 9L38 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='0.8'>
-<path d='M40 9L46 18' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='1.5'>
-<path d='M0 9V0' fill='none'/>
-</g>
-</g>
-</g>
-</g>
-<g stroke-width='2.4'>
-<path d='M-4 0C-4 2.20917-2.20917 4 0 4S4 2.20917 4 0' fill='none'/>
-</g>
-<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0' stroke='none'/>
 <g class='band'>
-<g stroke-width='2.4'>
-<path d='M-4 0V-96M4 0V-96' fill='none'/>
+<g stroke-width='1.85'>
+<g stroke-linecap='butt'>
+<path d='M-5 0V-96M5 0V-96' fill='none'/>
+</g>
 </g>
 </g>
 <g class='weight'>
-<g stroke-width='2.4'>
-<path d='M-4-96C-4-98.20917-2.20917-100 0-100S4-98.20917 4-96' fill='none'/>
+<g stroke-width='1.04'>
+<path d='M-1.5-99V-107M1.5-99V-107' fill='none'/>
 </g>
-<path d='M3-96C3-94.34312 1.65688-93 0-93S-3-94.34312-3-96S-1.65688-99 0-99S3-97.65688 3-96ZM0-96' stroke='none'/>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='1.5'>
-<path d='M0-96V-108' fill='none'/>
+<g stroke-width='1.85'>
+<path d='M-5-96C-5-98.76146-2.76146-101 0-101S5-98.76146 5-96' fill='none'/>
 </g>
-</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3.6-96C3.6-94.01175 1.98825-92.4 0-92.4S-3.6-94.01175-3.6-96S-1.98825-99.6 0-99.6S3.6-97.98825 3.6-96ZM0-96'/>
 </g>
 </g>
-<g stroke-linecap='round'>
-<g stroke-linejoin='round'>
-<g stroke-width='1.2'>
-<g stroke-width='1.5'>
+<g stroke-width='0.64'>
+<g fill='#fff'>
+<path d='M-4-107V-104.5H4V-107ZM4-104.5'/>
+</g>
+</g>
+<g stroke-width='1.04'>
 <g fill='#fff'>
 <g stroke-linejoin='miter'>
-<path d='M-12-107H12L18-133H-18Z'/>
-</g>
-</g>
-</g>
+<path d='M-14.4-107H14.4L19.5-133H-19.5Z'/>
 </g>
 </g>
 </g>
