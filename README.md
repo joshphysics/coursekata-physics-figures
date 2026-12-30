@@ -4,7 +4,7 @@ This public repository serves finished figures for the CourseKata physics book a
 
 | Repository | What belongs there |
 | --- | --- |
-| Private `coursekata-physics` | Editable TikZ and Python sources, generated files and previews in `diagrams/<chapter>/`. Book text in `<chapter>/<section>.md`. |
+| Private `coursekata-physics` | Editable TikZ and Python sources, the SVGs used in the book in `diagrams/<chapter>/`. Book text in `<chapter>/<section>.md`. |
 | Public `joshphysics/coursekata-physics-figures` (here) | Finished images on `main`, organized by chapter. Drop the leading `diagrams/` from the source path. |
 
 **For authors and agents** — Edit the source in the private book repo, preview locally, then publish the approved image here. A push to this repository can change a figure in every book release that already links to it. For a draft or a release-specific change, use a new filename and test it on the intended book branch first.
@@ -22,13 +22,13 @@ For a root-level file such as `pendulum.png`, replace `<path-to-file>` with the 
 In a Markdown cell in a notebook, or in ordinary Markdown, use an image link. This example uses a published figure.
 
 ```markdown
-![A heat pump uses work to transfer heat from a cold region to a hot region.](https://raw.githubusercontent.com/joshphysics/coursekata-physics-figures/main/power-cooling-heating/heat-pump-abstract-bw.svg)
+![A heat pump uses work to transfer heat from a cold region to a hot region.](https://raw.githubusercontent.com/joshphysics/coursekata-physics-figures/main/power-cooling-heating/heat-pump-abstract-sketch.svg)
 ```
 
 In the book, use centered HTML to control the width. Preserve the surrounding section’s style and describe the physics in the alt text. For a fixed width in a notebook, use an attribute such as `width="600"`.
 
 ```html
-<p align="center" style="text-align: center;"><img src="https://raw.githubusercontent.com/joshphysics/coursekata-physics-figures/main/power-cooling-heating/heat-pump-abstract-bw.svg" width="50%" alt="A heat pump uses work to transfer heat from a cold region to a hot region." /></p>
+<p align="center" style="text-align: center;"><img src="https://raw.githubusercontent.com/joshphysics/coursekata-physics-figures/main/power-cooling-heating/heat-pump-abstract-sketch.svg" width="50%" alt="A heat pump uses work to transfer heat from a cold region to a hot region." /></p>
 ```
 
 Static and animated SVGs use the same markup. Keep one readable Markdown file per section. The public URL replaces the old base64 and `.md.in` workflow. A relative path into the private repo will be inaccessible to readers.
@@ -36,34 +36,16 @@ Static and animated SVGs use the same markup. Keep one readable Markdown file pe
 ## Create or revise a figure
 
 1. In the private repo, check the current branch and working tree. Locate the figure in the section Markdown and search for other uses of the same filename. For a new figure, choose the chapter directory that matches the book.
-2. Edit the original `.tex` or Python generator. For a new TikZ drawing, start with a similar figure such as `heat-pump-abstract-bw.tex`. Keep the black-and-white line style, Montserrat labels, and the book’s math notation. Document the build command and any data sources in the source file.
+2. Edit the original `.tex` or Python generator. For a new TikZ drawing, start with a similar figure such as `heat-pump-abstract-sketch.tex`. Keep the black-and-white line style, Montserrat labels, and the book’s math notation. Document the build command and any data sources in the source file.
 3. Build the figure and review it at its intended width. Check labels, arrows, contrast, and any animation over a full loop. Share a local preview for review before publishing.
 
-### Build examples
+### Build the book figures
 
-Run these commands from the **private book repository root** with Python 3 and a TeX installation including TikZ, standalone, Montserrat, `latex` and `dvisvgm`. Check the source header for figure-specific instructions.
+From the private book repository root, run `python3 diagrams/build.py` with Python 3.9+ and a TeX installation including TikZ, standalone, Montserrat, `latex` and `dvisvgm`. The script generates intermediate files in a temporary directory and writes finished SVGs to the chapter folders. It does not publish anything.
 
-```sh
-cd diagrams/power-cooling-heating
-stem=heat-pump-abstract-bw
-latex -halt-on-error "$stem.tex"
-dvisvgm -n -b papersize "$stem.dvi" -o "$stem.svg"
-```
+See `diagrams/README.md` in the private repository for the source files and shared templates. Review both the question and feedback versions after editing the temperature scales. After editing `vapor_flow.py`, check the steam engine and refrigerator animations together.
 
-The SVG uses outlines for text so readers do not need the fonts installed. For an optional print copy and PNG preview, run `pdflatex "$stem.tex"` followed by `pdftoppm -singlefile -scale-to 1200 -png "$stem.pdf" "$stem"`.
-
-For the following examples, stay in the same chapter directory. Run the preparation command first, then use the listed stem in the two build commands above.
-
-| Figure | Preparation | SVG stem |
-| --- | --- | --- |
-| Cold and hot rooms | `python3 animate-rooms.py --many` builds the SVG directly | `cold-hot-rooms-many` |
-| Temperature scales | Build both versions after editing the shared drawing | `temperature-scales-bw` for the question, `temperature-scales-answered-bw` for feedback |
-| Electricity generation | Check the data and source attribution | `electricity-mix-bw` |
-| Steam engine | `python3 steam-particles.py` | `steam-engine-bw-animated` |
-| Refrigerator | `python3 refrigerator-flow.py` | `refrigerator-bw-animated` |
-| Abstract engine and pump | No generation step | `heat-engine-abstract-bw`, `heat-pump-abstract-bw` |
-
-The steam engine and refrigerator share `vapor_flow.py`. After changing it, regenerate and review both figures. The animated wrappers load the corresponding static TikZ drawings. Omit `-animated` from those two stems to rebuild the stills. Changes to generated particle files will be overwritten on the next build.
+Keep local previews and unused alternatives out of this public repo. Before removing a figure, check all book branches and any notebooks that might link to it. Previous versions can be recovered from Git history.
 
 ## Publish and verify
 
@@ -71,7 +53,7 @@ Use the GitHub upload interface to commit the approved image at the matching pat
 
 ```sh
 figures=../coursekata-physics-figures
-file=power-cooling-heating/heat-pump-abstract-bw.svg
+file=power-cooling-heating/heat-pump-abstract-sketch.svg
 git -C "$figures" remote -v
 git -C "$figures" status -sb
 git -C "$figures" switch main
