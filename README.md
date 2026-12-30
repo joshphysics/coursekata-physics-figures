@@ -36,12 +36,12 @@ Static and animated SVGs use the same markup. Keep one readable Markdown file pe
 ## Create or revise a figure
 
 1. In the private repo, check the current branch and working tree. Locate the figure in the section Markdown and search for other uses of the same filename. For a new figure, choose the chapter directory that matches the book.
-2. Edit the original `.tex` or Python generator. For a new TikZ drawing, start with a similar figure such as `heat-pump-abstract-sketch.tex`. Keep the black-and-white line style, Montserrat labels, and the book’s math notation. Document the build command and any data sources in the source file.
+2. Edit the original `.tex` or Python generator. Follow `diagrams/STYLE.md` in the private book repo. Use the three clocks in `oscillations/` as the reference for new drawings. Document the build command and any data sources in the source file.
 3. Build the figure and review it at its intended width. Check labels, arrows, contrast, and any animation over a full loop. Share a local preview for review before publishing.
 
 ### Build the book figures
 
-From the private book repository root, run `python3 diagrams/build.py` with Python 3.9+ and a TeX installation including TikZ, standalone, Montserrat, `latex` and `dvisvgm`. The script generates intermediate files in a temporary directory and writes finished SVGs to the chapter folders. It does not publish anything.
+From the private book repository root, run `python3 diagrams/build.py` with Python 3.9+ and a TeX installation including TikZ, standalone, Montserrat, TeX Gyre Pagella, Latin Modern, `latex` and `dvisvgm`. The script generates intermediate files in a temporary directory and writes finished SVGs to the chapter folders. It does not publish anything.
 
 See `diagrams/README.md` in the private repository for the source files and shared templates. Review both the question and feedback versions after editing the temperature scales. After editing `vapor_flow.py`, check the steam engine and refrigerator animations together.
 
