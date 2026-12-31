@@ -72,9 +72,9 @@
  </g>
  </g>
 </g>
-<path d='M0 43L151-40.2436' fill='none'/>
-<path d='M107.21-16.1029L127.32896-27.19423' fill='none'/>
-<g transform='matrix(0.87572,-0.48276,0.48276,0.87572,121.9652,-24.23734)'>
+<path d='M0 43L151-40.24358' fill='none'/>
+<path d='M107.21-16.10295L127.32896-27.19418' fill='none'/>
+<g transform='matrix(0.87572,-0.48276,0.48276,0.87572,121.9652,-24.23729)'>
 <g stroke-dasharray='none' stroke-dashoffset='0.0'>
  <g stroke-linejoin='miter'>
  <g stroke-linecap='butt'>
@@ -83,9 +83,9 @@
  </g>
  </g>
 </g>
-<path d='M-151-24H0' fill='none'/>
-<path d='M-87.58-24H-67.60596' fill='none'/>
-<g transform='translate(-73.73096,-24.0)'>
+<path d='M-151 21H0' fill='none'/>
+<path d='M-87.58 21H-67.60596' fill='none'/>
+<g transform='translate(-73.73096,21.0)'>
 <g stroke-dasharray='none' stroke-dashoffset='0.0'>
  <g stroke-linejoin='miter'>
  <g stroke-linecap='butt'>
@@ -94,9 +94,9 @@
  </g>
  </g>
 </g>
-<path d='M0-24L151 22.4615' fill='none'/>
-<path d='M107.21 8.9877L127.23566 15.14941' fill='none'/>
-<g transform='matrix(0.95575,0.29408,-0.29408,0.95575,121.38168,13.34816)'>
+<path d='M0 21L151-19.65384' fill='none'/>
+<path d='M107.21-7.86423L127.22418-13.25267' fill='none'/>
+<g transform='matrix(0.96559,-0.25996,0.25996,0.96559,121.30992,-11.66039)'>
 <g stroke-dasharray='none' stroke-dashoffset='0.0'>
  <g stroke-linejoin='miter'>
  <g stroke-linecap='butt'>
@@ -105,9 +105,9 @@
  </g>
  </g>
 </g>
-<path d='M-151-60H0' fill='none'/>
-<path d='M-87.58-60H-67.60596' fill='none'/>
-<g transform='translate(-73.73096,-60.0)'>
+<path d='M-151-13H0' fill='none'/>
+<path d='M-87.58-13H-67.60596' fill='none'/>
+<g transform='translate(-73.73096,-13.0)'>
 <g stroke-dasharray='none' stroke-dashoffset='0.0'>
  <g stroke-linejoin='miter'>
  <g stroke-linecap='butt'>
@@ -116,9 +116,31 @@
  </g>
  </g>
 </g>
-<path d='M0-60L151 56.1538' fill='none'/>
-<path d='M107.21 22.4692L127.42589 38.01996' fill='none'/>
-<g transform='matrix(0.79259,0.60968,-0.60968,0.79259,122.57129,34.28566)'>
+<path d='M0-13L151 12.16666' fill='none'/>
+<path d='M107.21 4.86833L127.19998 8.20001' fill='none'/>
+<g transform='matrix(0.98634,0.16438,-0.16438,0.98634,121.15863,7.19315)'>
+<g stroke-dasharray='none' stroke-dashoffset='0.0'>
+ <g stroke-linejoin='miter'>
+ <g stroke-linecap='butt'>
+ <path d='M0 3.5L6.5 0L0-3.5' fill='none'/>
+ </g>
+ </g>
+ </g>
+</g>
+<path d='M-151-48H0' fill='none'/>
+<path d='M-87.58-48H-67.60596' fill='none'/>
+<g transform='translate(-73.73096,-48.0)'>
+<g stroke-dasharray='none' stroke-dashoffset='0.0'>
+ <g stroke-linejoin='miter'>
+ <g stroke-linecap='butt'>
+ <path d='M0 3.5L6.5 0L0-3.5' fill='none'/>
+ </g>
+ </g>
+ </g>
+</g>
+<path d='M0-48L151 44.92307' fill='none'/>
+<path d='M107.21 17.97539L127.35707 30.3736' fill='none'/>
+<g transform='matrix(0.85161,0.52406,-0.52406,0.85161,122.14098,27.1637)'>
 <g stroke-dasharray='none' stroke-dashoffset='0.0'>
  <g stroke-linejoin='miter'>
  <g stroke-linecap='butt'>
