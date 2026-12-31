@@ -58,6 +58,9 @@
 </g>
 </g>
 </g>
+<defs> <clipPath id='trace'>
+<rect height='156' width='304' x='-152' y='-78'/>
+</clipPath> </defs> <style> @media (prefers-reduced-motion: no-preference) { @keyframes traceRays { 0% {transform:translateX(-304px)} 25%,30% {transform:translateX(-152px)} 45%,53% {transform:translateX(-74px)} 67%,100% {transform:translateX(0)} } @keyframes fadeRays { 0%,92% {opacity:1} 98%,100% {opacity:0} } #trace rect {animation:traceRays 6s linear infinite} .rays {animation:fadeRays 6s linear infinite} } </style> <g class='rays' clip-path='url(#trace)'>
 <path d='M-151 43H0' fill='none'/>
 <path d='M-87.58 43H-67.60596' fill='none'/>
 <g transform='translate(-73.73096,43.0)'>
@@ -123,6 +126,7 @@
  </g>
  </g>
  </g>
+</g>
 </g>
 </g>
 </g>

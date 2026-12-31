@@ -56,6 +56,12 @@
 </g>
 </g>
 </g>
+<defs> <clipPath id='trace'>
+<rect height='200' width='235' x='-152' y='-100'/>
+</clipPath> <clipPath id='extensions'>
+<rect height='100' width='114' x='-113' y='-50'/>
+</clipPath> </defs> <style> @media (prefers-reduced-motion: no-preference) { @keyframes traceRays { 0% {transform:translateX(-235px)} 25%,30% {transform:translateX(-83px)} 45%,100% {transform:translateX(0)} } @keyframes extendBack { 0%,50% {transform:translateX(114px)} 64%,69% {transform:translateX(35px)} 75%,100% {transform:translateX(0)} } @keyframes fadeRays { 0%,92% {opacity:1} 98%,100% {opacity:0} } #trace rect {animation:traceRays 6s linear infinite} #extensions rect {animation:extendBack 6s linear infinite} .rays {animation:fadeRays 6s linear infinite} } </style> <g class='rays'>
+<g clip-path='url(#trace)'>
 <path d='M-151 43H0' fill='none'/>
 <path d='M-87.58 43H-67.60596' fill='none'/>
 <g transform='translate(-73.73096,43.0)'>
@@ -77,11 +83,6 @@
  </g>
  </g>
  </g>
-</g>
-<g stroke-width='0.64'>
-<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
-<path d='M-112-18.7436L0 43' fill='none'/>
-</g>
 </g>
 <path d='M-151 21H0' fill='none'/>
 <path d='M-87.58 21H-67.60596' fill='none'/>
@@ -105,11 +106,6 @@
  </g>
  </g>
 </g>
-<g stroke-width='0.64'>
-<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
-<path d='M-112-9.1538L0 21' fill='none'/>
-</g>
-</g>
 <path d='M-151-13H0' fill='none'/>
 <path d='M-87.58-13H-67.60596' fill='none'/>
 <g transform='translate(-73.73096,-13.0)'>
@@ -131,11 +127,6 @@
  </g>
  </g>
  </g>
-</g>
-<g stroke-width='0.64'>
-<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
-<path d='M-112 5.6667L0-13' fill='none'/>
-</g>
 </g>
 <path d='M-151-48H0' fill='none'/>
 <path d='M-87.58-48H-67.60596' fill='none'/>
@@ -159,9 +150,28 @@
  </g>
  </g>
 </g>
+</g>
+<g clip-path='url(#extensions)'>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<path d='M-112-18.7436L0 43' fill='none'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<path d='M-112-9.1538L0 21' fill='none'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<path d='M-112 5.6667L0-13' fill='none'/>
+</g>
+</g>
 <g stroke-width='0.64'>
 <g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
 <path d='M-112 20.9231L0-48' fill='none'/>
+</g>
+</g>
 </g>
 </g>
 </g>
