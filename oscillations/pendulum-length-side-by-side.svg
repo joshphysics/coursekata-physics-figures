@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="516" viewBox="0 0 832 344" role="img">
+<title>Three pendulums of different lengths, current and simplified</title>
+<desc>Both groups swing in sync. The right group has plain round pivots and single-outline bobs without adjusting nuts.</desc>
+<rect width="832" height="344" fill="white"/>
+<path stroke="#d6d6d6" stroke-width=".8" d="M416 16V328"/>
+<g font-family="Palatino, Georgia, serif" font-size="17" font-style="italic" text-anchor="middle">
+<text x="208" y="25">Current</text><text x="624" y="25">Simplified</text>
+</g>
+<style> @property --phase { syntax:"&lt;angle&gt;"; inherits:true; initial-value:0deg; } @media (prefers-reduced-motion: no-preference) { @keyframes swing { from { --phase:0deg } to { --phase:360deg } } .pendulums { animation:swing 4.8s linear infinite } .swing { transform:rotate(calc(12deg * cos(var(--cycles) * var(--phase)))) } } </style>
+<g transform="translate(73,110)">
+<g stroke-miterlimit='10' transform='translate(-7.242844,-48.089668)scale(0.996264,-0.996264)'>
+<g fill='#000' stroke='#000'>
+<g stroke-width='0.4'>
+<g stroke-linejoin='round'>
+<g stroke-linecap='round'>
+ <g class='pendulums'>
+<g transform='translate(0,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-80' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:4' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-63' fill='none'/>
+</g>
+<g transform='translate(0,-63) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<path d='M-1.6-16V-18.5M1.6-16V-18.5' fill='none'/>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M-3.8-18.5V-21H3.8V-18.5ZM3.8-21'/>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M14.5 0C14.5 8.00822 8.00822 14.5 0 14.5S-14.5 8.00822-14.5 0S-8.00822-14.5 0-14.5S14.5-8.00822 14.5 0ZM0 0' fill='none'/>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M-1.7-1L1.7 1' fill='none'/>
+</g>
+</g>
+<g transform='translate(136,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-129' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:3' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-112' fill='none'/>
+</g>
+<g transform='translate(0,-112) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<path d='M-1.6-16V-18.5M1.6-16V-18.5' fill='none'/>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M-3.8-18.5V-21H3.8V-18.5ZM3.8-21'/>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M14.5 0C14.5 8.00822 8.00822 14.5 0 14.5S-14.5 8.00822-14.5 0S-8.00822-14.5 0-14.5S14.5-8.00822 14.5 0ZM0 0' fill='none'/>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M-1.7-1L1.7 1' fill='none'/>
+</g>
+</g>
+<g transform='translate(272,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-269' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:2' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-252' fill='none'/>
+</g>
+<g transform='translate(0,-252) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<path d='M-1.6-16V-18.5M1.6-16V-18.5' fill='none'/>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M-3.8-18.5V-21H3.8V-18.5ZM3.8-21'/>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M14.5 0C14.5 8.00822 8.00822 14.5 0 14.5S-14.5 8.00822-14.5 0S-8.00822-14.5 0-14.5S14.5-8.00822 14.5 0ZM0 0' fill='none'/>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+<g stroke-width='0.64'>
+<path d='M-1.7-1L1.7 1' fill='none'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+
+<g transform="translate(489,110)">
+<g stroke-miterlimit='10' transform='translate(-7.242844,-48.089668)scale(0.996264,-0.996264)'>
+<g fill='#000' stroke='#000'>
+<g stroke-width='0.4'>
+<g stroke-linejoin='round'>
+<g stroke-linecap='round'>
+ <g class='pendulums'>
+<g transform='translate(0,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-80' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:4' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-63' fill='none'/>
+</g>
+<g transform='translate(0,-63) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+</g>
+<g transform='translate(136,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-129' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:3' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-112' fill='none'/>
+</g>
+<g transform='translate(0,-112) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+</g>
+<g transform='translate(272,0)'>
+<g stroke-width='1.04'>
+<path d='M-32 10H32L31 6H6C5.15 6 5.15 5.3 5.15 4.5V0C5.15-2.8443 2.8443-5.15 0-5.15S-5.15-2.8443-5.15 0V4.5C-5.15 5.3-5.15 6-6 6H-31Z' fill='none'/>
+</g>
+<g stroke-width='0.64'>
+<g stroke-dasharray='4.0,3.0' stroke-dashoffset='0.0'>
+<g fill='#595959' stroke='#595959'>
+<path d='M0 0V-269' fill='none'/>
+</g>
+</g>
+</g>
+<g class='swing' style='--cycles:2' transform='rotate(12)'>
+<g stroke-width='0.75'>
+<path d='M0 0V-252' fill='none'/>
+</g>
+<g transform='translate(0,-252) scale(0.595238095238)'>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M16.8 0C16.8 9.2785 9.2785 16.8 0 16.8S-16.8 9.2785-16.8 0S-9.2785-16.8 0-16.8S16.8-9.2785 16.8 0ZM0 0'/>
+</g>
+</g>
+</g>
+</g>
+<g stroke-width='1.04'>
+<g fill='#fff'>
+<path d='M3 0C3 1.65688 1.65688 3 0 3S-3 1.65688-3 0S-1.65688-3 0-3S3-1.65688 3 0ZM0 0'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+
+</svg>
